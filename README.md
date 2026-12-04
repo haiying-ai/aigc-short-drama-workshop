@@ -73,10 +73,21 @@ cp -r aigc-short-drama-workshop/expert ~/.workbuddy/plugins/marketplaces/my-expe
 
 完整跑通分集规划 → 角色多年龄版本 → 场景资产 → 8 集分镜 → 视频提示词。包含 80 集 ABCD 细化大纲、人物/场景/道具三套资产库、8 条角色年龄版本一致性标注。
 
-![刘秀·帝王期](examples/guangwu-emperor/%E5%88%98%E7%A7%80-%E7%89%88%E6%9C%AC5%EF%BC%9A31%E5%B2%81%20%E4%B8%9C%E6%B1%89%E5%BC%80%E5%9B%BD%E5%B8%9D%E7%8E%8B.jpg)
-![刘秀·书生期](examples/guangwu-emperor/%E5%88%98%E7%A7%80-%E7%89%88%E6%9C%AC1%EF%BC%9A20%E5%B2%81%20%E9%95%BF%E5%AE%89%E5%A4%AA%E5%AD%A6%E4%B9%A6%E7%94%9F.jpg)
-![昆阳城外·火攻突袭](examples/guangwu-emperor/%E6%98%86%E9%98%B3%E5%9F%8E%E5%A4%96%C2%B7%E7%81%AB%E6%94%BB%E7%AA%81%E8%A2%AD.jpg)
-![鄗城千秋亭·登基大典](examples/guangwu-emperor/%E9%84%97%E5%9F%8E%E5%8D%83%E7%A7%8B%E4%BA%AD%C2%B7%E7%99%BB%E5%9F%BA%E5%A4%A7%E5%85%B8.jpg)
+**场景资产 · 大军围城**
+![昆阳城·新莽大军围城](examples/guangwu-emperor/%E6%98%86%E9%98%B3%E5%9F%8E%C2%B7%E6%96%B0%E8%8E%BD%E5%A4%A7%E5%86%9B%E5%9B%B4%E5%9F%8E.jpg)
+
+**场景资产 · 夜间突围**
+![昆水河畔·十三骑突围](examples/guangwu-emperor/%E6%98%86%E6%B0%B4%E6%B2%B3%E7%95%94%C2%B7%E5%8D%81%E4%B8%89%E9%AA%91%E7%AA%81%E5%9B%B4.jpg)
+
+**场景资产 · 长安街市**
+![长安街市·执金吾仪仗](examples/guangwu-emperor/%E9%95%BF%E5%AE%89%E8%A1%97%E5%B8%82%C2%B7%E6%89%A7%E9%87%91%E5%90%BE%E4%BB%AA%E4%BB%97.jpg)
+
+**角色入景 · 阴丽华**
+![新野阴府后园·初见阴丽华](examples/guangwu-emperor/%E6%96%B0%E9%87%8E%E9%98%B4%E5%BA%9C%E5%90%8E%E5%9B%AD%C2%B7%E5%88%9D%E8%A7%81%E9%98%B4%E4%B8%BD%E5%8D%8E.jpg)
+
+**角色四视图 · 年龄一致性**
+![刘秀·帝王期](examples/guangwu-emperor/%E5%88%98%E7%A7%80-%E5%B8%9D%E7%8E%8B%E6%9C%9F.jpg)
+![刘秀·书生期](examples/guangwu-emperor/%E5%88%98%E7%A7%80-%E4%B9%A6%E7%94%9F%E6%9C%9F.jpg)
 
 ### 《华佗·奇幻追星旅》
 
@@ -90,15 +101,6 @@ Q 版角色与场景资产，配套剧本与分镜脚本，验证脚本到视觉
 从成片反推提示词模式，沉淀哭戏、射箭、军阵、武侠感、真实感等风格模式，附 12 篇电影知识板。
 
 ![哭戏反推](examples/reverse-engineering/%E5%93%AD.jpg)
-
-## 提示词知识库来源
-
-- awesome-gpt-image-2 工业级提示词引擎
-- 即梦词库-图片
-- 飞书《故事板海报提示词》
-- waytoagi 社区《万能角色图提示词框架》（作者 Siri）
-- 熙娱AI 高赞提示词库 4854 条精选
-- 8 条人工验证的四视图样例 + 17 模块结构骨架
 
 ## 许可
 
