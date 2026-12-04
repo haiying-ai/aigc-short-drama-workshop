@@ -73,23 +73,23 @@ cp -r aigc-short-drama-workshop/expert ~/.workbuddy/plugins/marketplaces/my-expe
 
 完整跑通分集规划 → 角色多年龄版本 → 场景资产 → 8 集分镜 → 视频提示词。包含 80 集 ABCD 细化大纲、人物/场景/道具三套资产库、8 条角色年龄版本一致性标注。
 
-![刘秀·帝王期](<examples/guangwu-emperor/刘秀-版本5：31岁 东汉开国皇帝.jpg>)
-![刘秀·书生期](<examples/guangwu-emperor/刘秀-版本1：20岁 长安太学书生.jpg>)
-![昆阳城外·火攻突袭](<examples/guangwu-emperor/昆阳城外·火攻突袭.jpg>)
-![鄗城千秋亭·登基大典](<examples/guangwu-emperor/鄗城千秋亭·登基大典.jpg>)
+![刘秀·帝王期](examples/guangwu-emperor/%E5%88%98%E7%A7%80-%E7%89%88%E6%9C%AC5%EF%BC%9A31%E5%B2%81%20%E4%B8%9C%E6%B1%89%E5%BC%80%E5%9B%BD%E5%B8%9D%E7%8E%8B.jpg)
+![刘秀·书生期](examples/guangwu-emperor/%E5%88%98%E7%A7%80-%E7%89%88%E6%9C%AC1%EF%BC%9A20%E5%B2%81%20%E9%95%BF%E5%AE%89%E5%A4%AA%E5%AD%A6%E4%B9%A6%E7%94%9F.jpg)
+![昆阳城外·火攻突袭](examples/guangwu-emperor/%E6%98%86%E9%98%B3%E5%9F%8E%E5%A4%96%C2%B7%E7%81%AB%E6%94%BB%E7%AA%81%E8%A2%AD.jpg)
+![鄗城千秋亭·登基大典](examples/guangwu-emperor/%E9%84%97%E5%9F%8E%E5%8D%83%E7%A7%8B%E4%BA%AD%C2%B7%E7%99%BB%E5%9F%BA%E5%A4%A7%E5%85%B8.jpg)
 
 ### 《华佗·奇幻追星旅》
 
 Q 版角色与场景资产，配套剧本与分镜脚本，验证脚本到视觉资产的快速落地。
 
-![华佗封面海报](<examples/hua-tuo/封面海报.jpg>)
-![Q版华佗](<examples/hua-tuo/Q版华佗.jpg>)
+![华佗封面海报](examples/hua-tuo/%E5%B0%81%E9%9D%A2%E6%B5%B7%E6%8A%A5.jpg)
+![Q版华佗](examples/hua-tuo/Q%E7%89%88%E5%8D%8E%E4%BD%97.jpg)
 
 ### 提示词反推工作流
 
 从成片反推提示词模式，沉淀哭戏、射箭、军阵、武侠感、真实感等风格模式，附 12 篇电影知识板。
 
-![哭戏反推](<examples/reverse-engineering/哭.jpg>)
+![哭戏反推](examples/reverse-engineering/%E5%93%AD.jpg)
 
 ## 提示词知识库来源
 
