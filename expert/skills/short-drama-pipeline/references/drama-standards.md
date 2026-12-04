@@ -307,14 +307,14 @@ OUTPUTS/项目名/
 
 | 参考内容 | 文件路径 |
 |---------|---------|
-| 分镜剧本对标 | `e:\TraeProjects\video\反推\曹操关羽\曹操关羽-反推.md` |
-| 宏大场面对标 | `e:\TraeProjects\video\反推\宏大\宏大-反推.md` |
-| 武侠感对标 | `e:\TraeProjects\video\反推\武侠感\武侠感-反推.md` |
-| 人物真实感对标 | `e:\TraeProjects\video\反推\真实感\真实感-反推.md` |
-| 情绪刻画对标 | `e:\TraeProjects\video\反推\七情\七情-反推.md` |
-| 镜头专业知识对标 | `e:\TraeProjects\video\反推\已完成\电影知识板\` |
-| 角色图提示词框架 | `e:\TraeProjects\.prompt\角色图&故事板提示词框架.md` |
-| 成品案例 | `e:\TraeProjects\OUTPUTS\光武大帝\` |
+| 分镜剧本对标 | `%VIDEO_PROJECTS%\反推\曹操关羽\曹操关羽-反推.md` |
+| 宏大场面对标 | `%VIDEO_PROJECTS%\反推\宏大\宏大-反推.md` |
+| 武侠感对标 | `%VIDEO_PROJECTS%\反推\武侠感\武侠感-反推.md` |
+| 人物真实感对标 | `%VIDEO_PROJECTS%\反推\真实感\真实感-反推.md` |
+| 情绪刻画对标 | `%VIDEO_PROJECTS%\反推\七情\七情-反推.md` |
+| 镜头专业知识对标 | `%VIDEO_PROJECTS%\反推\已完成\电影知识板\` |
+| 角色图提示词框架 | `%PROMPT_LIBRARY%\角色图&故事板提示词框架.md` |
+| 成品案例 | `%VIDEO_OUTPUTS%\光武大帝\` |
 
 ---
 
