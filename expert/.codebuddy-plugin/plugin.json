@@ -3,8 +3,9 @@
   "version": "1.0.0",
   "description": "An end-to-end AI short drama production expert covering scriptwriting, episode breakdown, storyboarding, character turnarounds, scene prompts and asset management.",
   "author": {
-    "name": "Sun Bing",
-    "email": "sunbing@example.com"
+    "name": "haiying-ai",
+    "email": "26645598+haiying-ai@users.noreply.github.com",
+    "url": "https://github.com/haiying-ai/aigc-short-drama-workshop"
   },
   "homepage": "https://github.com/haiying-ai/aigc-short-drama-workshop",
   "license": "MIT",

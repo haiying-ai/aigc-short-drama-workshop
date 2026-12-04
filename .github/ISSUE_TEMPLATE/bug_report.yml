@@ -1,0 +1,57 @@
+name: 问题报告
+description: 报告安装、文档、发布包或流程中的可复现问题
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请先搜索已有 Issue，避免重复。
+        安全问题请勿在此提交，见 [SECURITY.md](https://github.com/haiying-ai/aigc-short-drama-workshop/blob/main/SECURITY.md)。
+  - type: dropdown
+    id: area
+    attributes:
+      label: 问题出在哪
+      options:
+        - 安装 / 专家包未被识别
+        - plugin.json 或 Skill 路径错误
+        - 发布 zip 解压异常或文件缺失
+        - 文档说明与实际不符
+        - 流水线某一步跑不通
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 问题描述
+      description: 发生了什么？预期是什么？
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 解压 / 安装 aigc-short-drama-workshop.zip 到 ...
+        2. 对专家说 "……"
+        3. 看到……
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: 环境信息
+      placeholder: |
+        OS: Windows 11 / macOS 15 / Ubuntu 24.04
+        宿主: WorkBuddy / CodeBuddy / 其他 Agent
+        专家包版本: v1.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 输出或截图
+      description: 请附关键输出；先删除 Cookie、令牌、个人邮箱等敏感内容
+      render: shell
+    validations:
+      required: false

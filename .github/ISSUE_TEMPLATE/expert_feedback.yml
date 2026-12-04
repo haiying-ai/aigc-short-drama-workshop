@@ -1,0 +1,45 @@
+name: 专家包效果反馈
+description: 反馈生成效果或流水线产物不符合预期，或提出新的题材与玩法
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这里只收「效果与内容」类反馈。
+        安装失败、文档错误或发布包缺失，请改用「问题报告」模板。
+  - type: dropdown
+    id: stage
+    attributes:
+      label: 出问题的环节
+      options:
+        - 剧本 / 分集大纲
+        - 分镜脚本
+        - 角色四视图设定图
+        - 场景图提示词
+        - 电影感视频提示词
+        - 素材一致性管理
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: 你的输入
+      description: 题材、剧本片段或一句话需求
+      placeholder: 例如：3 分钟 AI 真人短剧，讲东汉开国
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望效果与实际效果
+      description: 哪一步对、哪一步不对，尽量具体
+    validations:
+      required: true
+  - type: textarea
+    id: image
+    attributes:
+      label: 结果图（可选）
+      description: 可直接粘贴图片；请勿上传含个人信息的照片
+    validations:
+      required: false
