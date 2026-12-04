@@ -1,0 +1,63 @@
+{
+  "name": "aigc-short-drama-workshop",
+  "version": "1.0.0",
+  "description": "An end-to-end AI short drama production expert covering scriptwriting, episode breakdown, storyboarding, character turnarounds, scene prompts and asset management.",
+  "author": {
+    "name": "Sun Bing",
+    "email": "sunbing@example.com"
+  },
+  "homepage": "https://github.com/haiying-ai/aigc-short-drama-workshop",
+  "license": "MIT",
+  "keywords": ["AI短剧", "分镜", "提示词", "角色四视图", "素材管理", "video prompt", "storyboard"],
+  "agents": ["./agents/aigc-short-drama-workshop.md"],
+  "skills": [
+    "./skills/short-drama-pipeline",
+    "./skills/character-turnaround",
+    "./skills/prompt-library",
+    "./skills/cinematic-video-prompt",
+    "./skills/vibe-creating-prompt",
+    "./skills/asset-manager"
+  ],
+
+  "expertType": "agent",
+  "agentName": "aigc-short-drama-workshop",
+
+  "displayName": {
+    "en": "Short Drama Studio",
+    "zh": "短剧工坊"
+  },
+  "profession": {
+    "en": "AI Short Drama Producer",
+    "zh": "AI短剧全流程制作人"
+  },
+  "displayDescription": {
+    "en": "End-to-end AI short drama production: script, episodes, storyboards, character turnarounds, scene prompts and asset consistency management.",
+    "zh": "全流程短剧制作专家，擅长剧本分集、电影感分镜、角色三视图四视图提示词与素材一致性管理。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "06-ContentCreative",
+  "defaultInitPrompt": {
+    "zh": "我想做一个 3 分钟的 AI 真人短剧，帮我从故事到分镜完整走一遍",
+    "en": "I want to make a 3-minute AI live-action short drama. Walk me through the full pipeline from story to storyboard."
+  },
+  "plugin": "aigc-short-drama-workshop",
+  "tags": [
+    { "en": "Short Drama", "zh": "短剧制作" },
+    { "en": "Storyboard & Prompts", "zh": "分镜提示词" },
+    { "en": "Character Design", "zh": "角色设定图" }
+  ],
+  "quickPrompts": [
+    {
+      "en": "I want to make a 3-minute AI live-action short drama. Walk me through the full pipeline from story to storyboard.",
+      "zh": "我想做一个 3 分钟的 AI 真人短剧，帮我从故事到分镜完整走一遍"
+    },
+    {
+      "en": "Write a four-view turnaround prompt for a guochao 3D half-realistic anime-style character.",
+      "zh": "帮我写一条国漫 3D 半写实角色的四视图提示词"
+    },
+    {
+      "en": "Turn this script into a storyboard ready for AI video generation.",
+      "zh": "把这段剧本拆成可直接生成视频的分镜脚本"
+    }
+  ]
+}
