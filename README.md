@@ -33,20 +33,21 @@
 
 路由规则内置在 `character-turnaround/SKILL.md`：用户提到国漫/BJD/萌娃走 A；提到真人写实/古风极繁/水墨/2D 走 B；无倾向默认 A 并提示可切换；说“三视图”则去掉面部特写模块。
 
-## 快速开始
+## 使用方式
 
-### 方式一：直接安装专家包
+### 在 WorkBuddy 中召唤
 
-1. 下载仓库根目录的 `aigc-short-drama-workshop.zip`
-2. WorkBuddy → 专家 → 发布专家 → 上传完整代码包
-3. 审核通过后即可在专家中心使用
+专家上架后，在 WorkBuddy 左侧「专家·技能·连接器 → 专家」搜索「短剧工坊」，点击「召唤专家」即可使用。如果拿到作者分享的专家链接，打开链接也能召唤一个副本。
 
-### 方式二：本地源码
+仓库根目录的 `aigc-short-drama-workshop.zip` 是完整专家包源码，供开发者提交、二次分发或本地研究使用；普通使用者不需要自行上传。
+
+### 本地源码
 
 ```bash
 git clone https://github.com/haiying-ai/aigc-short-drama-workshop.git
-cp -r aigc-short-drama-workshop/expert ~/.workbuddy/plugins/marketplaces/my-experts/plugins/
 ```
+
+全部提示词与工作流定义位于 `expert/` 目录。
 
 ## 目录结构
 
