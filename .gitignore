@@ -10,5 +10,5 @@ __pycache__/
 *.py[cod]
 .venv/
 
-# WorkBuddy local runtime
+# Local runtime
 .workbuddy/

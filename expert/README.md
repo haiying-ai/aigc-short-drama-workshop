@@ -48,29 +48,9 @@ Agent 型（单个 AI 专家）
 
 路由由 `character-turnaround` 技能自动完成；无风格倾向时默认 A 路线并提示可切换。
 
-## 头像
+## 视觉标识
 
-头像自动生成在 `avatars/` 目录下，可手动替换。要求：PNG/JPG，512×512 px，单张不超过 500KB。
-
-## 安装
-
-将专家包目录放到专家目录下：
-
-```
-~/.workbuddy/plugins/marketplaces/my-experts/plugins/aigc-short-drama-workshop/
-```
-
-然后运行注册命令使其可见：
-
-```bash
-python3 scripts/register_expert.py <expert-dir>
-```
-
-## 打包分享
-
-```bash
-python3 scripts/package_expert.py <expert-dir>
-```
+头像位于 `avatars/` 目录下，可手动替换。要求：PNG/JPG，512×512 px，单张不超过 500KB。
 
 ## 许可
 
