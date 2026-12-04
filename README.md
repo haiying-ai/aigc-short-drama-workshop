@@ -47,34 +47,44 @@ AI 短剧做不长、做不稳，通常不是卡在"生成一张好看的图"，
 - **812 行**角色提示词，主角刘秀按正史外貌写出 **6 个年龄版本**，同一张脸贯穿 20 岁书生到 31 岁帝王
 - 人物 / 场景 / 道具三套独立资产库，统一写实质感与历史形制
 
-**场景资产 · 大军围城**
-![昆阳城·新莽大军围城](examples/guangwu-emperor/%E6%98%86%E9%98%B3%E5%9F%8E%C2%B7%E6%96%B0%E8%8E%BD%E5%A4%A7%E5%86%9B%E5%9B%B4%E5%9F%8E.jpg)
+**场景资产与角色入景**
 
-**场景资产 · 夜间突围**
-![昆水河畔·十三骑突围](examples/guangwu-emperor/%E6%98%86%E6%B0%B4%E6%B2%B3%E7%95%94%C2%B7%E5%8D%81%E4%B8%89%E9%AA%91%E7%AA%81%E5%9B%B4.jpg)
-
-**场景资产 · 长安街市**
-![长安街市·执金吾仪仗](examples/guangwu-emperor/%E9%95%BF%E5%AE%89%E8%A1%97%E5%B8%82%C2%B7%E6%89%A7%E9%87%91%E5%90%BE%E4%BB%AA%E4%BB%97.jpg)
-
-**角色入景 · 阴丽华**
-![新野阴府后园·初见阴丽华](examples/guangwu-emperor/%E6%96%B0%E9%87%8E%E9%98%B4%E5%BA%9C%E5%90%8E%E5%9B%AD%C2%B7%E5%88%9D%E8%A7%81%E9%98%B4%E4%B8%BD%E5%8D%8E.jpg)
+<table>
+  <tr>
+    <td align="center"><img src="examples/guangwu-emperor/%E6%98%86%E9%98%B3%E5%9F%8E%C2%B7%E6%96%B0%E8%8E%BD%E5%A4%A7%E5%86%9B%E5%9B%B4%E5%9F%8E.jpg" width="100%"><br><sub>昆阳城 · 新莽大军围城</sub></td>
+    <td align="center"><img src="examples/guangwu-emperor/%E6%98%86%E6%B0%B4%E6%B2%B3%E7%95%94%C2%B7%E5%8D%81%E4%B8%89%E9%AA%91%E7%AA%81%E5%9B%B4.jpg" width="100%"><br><sub>昆水河畔 · 十三骑突围</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="examples/guangwu-emperor/%E9%95%BF%E5%AE%89%E8%A1%97%E5%B8%82%C2%B7%E6%89%A7%E9%87%91%E5%90%BE%E4%BB%AA%E4%BB%97.jpg" width="100%"><br><sub>长安街市 · 执金吾仪仗</sub></td>
+    <td align="center"><img src="examples/guangwu-emperor/%E6%96%B0%E9%87%8E%E9%98%B4%E5%BA%9C%E5%90%8E%E5%9B%AD%C2%B7%E5%88%9D%E8%A7%81%E9%98%B4%E4%B8%BD%E5%8D%8E.jpg" width="100%"><br><sub>新野阴府 · 初见阴丽华</sub></td>
+  </tr>
+</table>
 
 **角色四视图 · 年龄一致性**
-![刘秀·帝王期](examples/guangwu-emperor/%E5%88%98%E7%A7%80-%E5%B8%9D%E7%8E%8B%E6%9C%9F.jpg)
-![刘秀·书生期](examples/guangwu-emperor/%E5%88%98%E7%A7%80-%E4%B9%A6%E7%94%9F%E6%9C%9F.jpg)
+
+<table>
+  <tr>
+    <td align="center"><img src="examples/guangwu-emperor/%E5%88%98%E7%A7%80-%E5%B8%9D%E7%8E%8B%E6%9C%9F.jpg" width="100%"><br><sub>刘秀 · 帝王期（31 岁）</sub></td>
+    <td align="center"><img src="examples/guangwu-emperor/%E5%88%98%E7%A7%80-%E4%B9%A6%E7%94%9F%E6%9C%9F.jpg" width="100%"><br><sub>刘秀 · 书生期（20 岁）</sub></td>
+  </tr>
+</table>
 
 ### 案例二：《华佗·奇幻追星旅》5 分钟喜剧短片
 
 393 行剧本 + Q 版角色/场景资产 + 分镜脚本，验证同一套流程在小体量项目上也能快速落地。
 
-![华佗封面海报](examples/hua-tuo/%E5%B0%81%E9%9D%A2%E6%B5%B7%E6%8A%A5.jpg)
-![Q版华佗](examples/hua-tuo/Q%E7%89%88%E5%8D%8E%E4%BD%97.jpg)
+<table>
+  <tr>
+    <td align="center"><img src="examples/hua-tuo/%E5%B0%81%E9%9D%A2%E6%B5%B7%E6%8A%A5.jpg" width="100%"><br><sub>封面海报</sub></td>
+    <td align="center"><img src="examples/hua-tuo/Q%E7%89%88%E5%8D%8E%E4%BD%97.jpg" width="100%"><br><sub>Q 版角色资产</sub></td>
+  </tr>
+</table>
 
 ### 案例三：成片反推
 
 从已发布成片反推提示词结构，沉淀哭戏、射箭、军阵、武侠感、真实感等可复用模式，附 12 篇电影知识板——把"别人拍得好看"变成"我能复现的参数"。
 
-![哭戏反推](examples/reverse-engineering/%E5%93%AD.jpg)
+<img src="examples/reverse-engineering/%E5%93%AD.jpg" width="45%">
 
 ## 四视图双路线：按风格选骨架
 
